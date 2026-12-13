@@ -9,7 +9,7 @@ Mini game chạy ngay trên trình duyệt: điều khiển cô bé nhỏ hứng
 - Kéo chuột hoặc lướt ngón tay trên màn hình để di chuyển cô bé. Trên máy tính có thể dùng phím ← →.
 - Bạn có 3 mạng. Để rơi mất đùi gà là mất 1 mạng.
 - Game càng lâu thì đồ rơi càng nhanh.
-- Kỷ lục được lưu ngay trên trình duyệt của bạn.
+- Kỷ lục được lưu ngay 
 
 ## Vật phẩm
 
@@ -21,12 +21,4 @@ Mini game chạy ngay trên trình duyệt: điều khiển cô bé nhỏ hứng
 
 ## Công nghệ
 
-HTML, CSS và JavaScript thuần, vẽ bằng Canvas. Toàn bộ game nằm trong một file `index.html`, không cần cài đặt gì thêm.
-
-## Chạy trên máy
-
-Tải file `index.html` về và mở bằng trình duyệt.
-
-## Tác giả
-
-Trần Quang Vinh ([@quangvinh-2011](https://github.com/quangvinh-2011))
+HTML, CSS và JavaScript thuần, vẽ bằng Canvas. 
